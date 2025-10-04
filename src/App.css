@@ -1,0 +1,147 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  text-align: center;
+}
+
+.title {
+  font-size: 50px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #000000;
+  letter-spacing: 1.5px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  user-select: none;
+  z-index: 2;
+  position: relative;
+  text-align: center;
+  margin-bottom: 90px;
+
+}
+
+.calculator {
+  background: #1d504f;
+  padding: 30px;
+  border-radius: 20px;
+  display: inline-block;
+  transform: scale(1.15);
+  transform-origin: center;
+  overflow: visible;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  position: relative;
+  z-index: 1;
+}
+
+.display {
+  background: #00b4ad;
+  color: #253f50;
+  font-size: 36px;
+  text-align: right;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 18px;
+  min-height: 80px;
+}
+
+.keypad {
+  display: grid;
+  grid-template-columns: repeat(4, 110px);
+  grid-gap: 14px;
+  justify-content: center;
+
+}
+
+.button {
+  padding: 20px;
+  font-size: 24px;
+  cursor: pointer;
+  background: #92a8a8;
+  color: #ffffff;
+  transition: 0.18s;
+  min-width: 110px;
+  min-height: 72px;
+  appearance: auto;
+  text-rendering: auto;
+  letter-spacing: normal;
+  word-spacing: normal;
+  line-height: normal;
+  text-transform: none;
+  text-indent: 0px;
+  text-shadow: none;
+  display: inline-block;
+  text-align: center;
+  cursor: default;
+  box-sizing: border-box;
+  margin: 0em 0em 0em 0em;
+  padding-block: 1px;
+  padding-inline: 6px;
+  border-width: 2px;
+  border-style: outset;
+  border-color: buttonborder;
+  border-image: initial;
+
+}
+
+.button:hover {
+  background: #b8c2c7;
+}
+
+.button:focus {
+  outline: none;
+}
+
+.button:active {
+  border-style: outset;
+  border-color: buttonborder;
+  border-image: initial;
+  transform: translate(2px, 2px);
+
+}
+
+.clear {
+  background: #ff3d27;
+  color: white;
+  font-size: 20px;
+  padding: 18px;
+}
+
+.clear:hover {
+  background: #d42a15;
+}
+
+.equals {
+  background: #32b5f2;
+  color: white;
+  font-size: 20px;
+  padding: 18px;
+}
+
+.equals:hover {
+  background: #00a5e3;
+}
+
+.surname {
+  display: block;
+  box-sizing: border-box;
+  margin-top: 18px;
+  width: 100%;
+  background: #4d9686;
+  color: #ffffff;
+  font-size: 20px;
+  padding: 14px;
+  border-radius: 12px;
+  text-align: center;
+  z-index: 2;
+}
+
+.surname:hover {
+  background: #2f8a76;
+}
