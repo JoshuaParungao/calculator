@@ -130,6 +130,7 @@ body {
 
 .surname {
   display: block;
+  text-transform: uppercase;
   box-sizing: border-box;
   margin-top: 18px;
   width: 100%;
@@ -144,4 +145,7 @@ body {
 
 .surname:hover {
   background: #2f8a76;
+}
+.surname:active {
+  transform: translate(2px, 2px);
 }
